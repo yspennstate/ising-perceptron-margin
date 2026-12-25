@@ -1,5 +1,7 @@
 # The Ising perceptron at nonzero margin: certified bounds along the replica-symmetric curve
 
+Zenodo: [doi:10.5281/zenodo.23329765](https://doi.org/10.5281/zenodo.23329765) (all versions).
+
 Verification code, certificates, and paper for the margin extension of
 the Ising perceptron capacity results: the replica-symmetric threshold
 alpha_*(kappa) of the binary-weight perceptron that stores
